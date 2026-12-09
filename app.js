@@ -28,7 +28,7 @@ const products = [
     name: "Loafer Nyeusi Yenye Mapambo",
     category: "Men's Official",
     price: 50000,
-    size:40--45,
+    size:40,41,42,43,44,45,
     image: "assets/loafer-mapambo.jpg",
     description: "Muonekano wa ofisini wenye mguso wa kipekee."
   },
@@ -37,7 +37,7 @@ const products = [
     name: "Sneaker Nyeupe na Nyekundu",
     category: "Jordan",
     price: 55000,
-    size:40--45,
+    size:40,41,42,43,44,45,
     image: "assets/sneaker-nyeupe.jpg",
     description: "Rangi nyepesi inayokamilisha mtindo wa mtaani."
   },
@@ -46,7 +46,7 @@ const products = [
     name: "Sneaker ya Kijani",
     category: "Jordan",
     price: 55000,
-    size:40--45,
+    size:40,41,42,43,44,45,
     image: "assets/sneaker-kijani.jpg",
     description: "Rangi ya kijani kwa mwonekano unaojitofautisha."
   },
@@ -55,7 +55,7 @@ const products = [
     name: "Sneaker Nyeusi",
     category: "Nike",
     price: 55000,
-    size:40--45,
+    size:40,41,42,43,44,45,
     image: "assets/sneaker-nyeusi.jpg",
     description: "Rangi nyeusi rahisi kuoanisha na mavazi mengi."
   },
@@ -64,7 +64,7 @@ const products = [
     name: "Sneaker Nyekundu",
     category: "Nike",
     price: 55000,
-    size:40--45,
+    size:40,41,42,43,44,45,
     image: "assets/sneaker-nyekundu.jpg",
     description: "Rangi nyekundu kwa hatua zenye ujasiri."
   }
