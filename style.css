@@ -304,4 +304,47 @@ body {
 .category-card img {
   filter: none !important;
 }
+/* MAWASILIANO - WHITE AND GOLD THEME */
 
+.contact-page {
+  background: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #fffbea 50%,
+    #ffe9a8 100%
+  );
+  color: #171717;
+  padding: 40px 20px;
+}
+
+.contact-page h1,
+.contact-page h2,
+.contact-page h3 {
+  color: #b8860b !important;
+}
+
+.contact-page p,
+.contact-page label,
+.contact-page span {
+  color: #171717 !important;
+}
+
+.contact-page a {
+  color: #b8860b !important;
+  font-weight: bold;
+}
+
+.contact-page input,
+.contact-page textarea {
+  background: #ffffff;
+  color: #171717;
+  border: 1px solid #d4af37;
+  border-radius: 10px;
+}
+
+.contact-page button {
+  background: #d4af37;
+  color: #171717;
+  border: none;
+  border-radius: 10px;
+}
