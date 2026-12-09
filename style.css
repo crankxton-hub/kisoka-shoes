@@ -348,3 +348,161 @@ body {
   border: none;
   border-radius: 10px;
 }
+
+/* =====================================
+   KISOKA SHOES - MAWASILIANO THEME
+   YELLOWISH PINK + GREEN + GOLD + BLACK + RED
+===================================== */
+
+.contact-body {
+  background: linear-gradient(
+    125deg,
+    #f4c5a8 0%,
+    #e9a9a5 35%,
+    #b8cf9b 70%,
+    #d9bd70 100%
+  ) !important;
+  color: #17120d !important;
+}
+
+/* Announcement */
+.contact-body .announcement {
+  background: #762b25 !important;
+  color: #f2d17a !important;
+}
+
+/* Header */
+.contact-body .site-header {
+  background: #315b3b !important;
+  border-bottom: 2px solid #d4af37 !important;
+}
+
+.contact-body .brand-name {
+  color: #17120d !important;
+}
+
+.contact-body .brand-name b,
+.contact-body .brand-mark span {
+  color: #f0c75e !important;
+}
+
+.contact-body .brand-name small {
+  color: #f3dca0 !important;
+}
+
+.contact-body .nav-link {
+  color: #f8e6bd !important;
+}
+
+.contact-body .nav-contact {
+  background: #d4af37 !important;
+  color: #17120d !important;
+}
+
+/* Main page background */
+.contact-body .contact-page,
+.contact-body .contact-section {
+  background: linear-gradient(
+    135deg,
+    #f4c5a8 0%,
+    #e8aaa4 35%,
+    #c0d4a2 75%,
+    #e2c477 100%
+  ) !important;
+  color: #17120d !important;
+}
+
+/* Main heading */
+.contact-body .page-title {
+  color: #17120d !important;
+}
+
+.contact-body .page-title span {
+  color: #a52a24 !important;
+}
+
+.contact-body .eyebrow,
+.contact-body .contact-lede,
+.contact-body .order-note {
+  color: #21180f !important;
+}
+
+/* Contact cards */
+.contact-body .contact-card {
+  background: linear-gradient(
+    145deg,
+    #f4d5b5,
+    #c4d6a6
+  ) !important;
+  border: 2px solid #bd922c !important;
+  color: #17120d !important;
+  box-shadow: 0 8px 20px rgba(65, 45, 15, 0.15);
+}
+
+.contact-body .contact-card b {
+  color: #17120d !important;
+}
+
+.contact-body .contact-label {
+  color: #9a261f !important;
+}
+
+.contact-body .contact-icon {
+  color: #a77a12 !important;
+}
+
+.contact-body .contact-card small {
+  color: #342619 !important;
+}
+
+/* WhatsApp button */
+.contact-body .button-light {
+  background: #d4af37 !important;
+  color: #17120d !important;
+  border: 2px solid #9c7416 !important;
+  font-weight: bold;
+}
+
+.contact-body .button-light:hover {
+  background: #a52a24 !important;
+  color: #f8df9b !important;
+}
+
+/* Footer */
+.contact-body .site-footer {
+  background: #315b3b !important;
+  border-top: 2px solid #d4af37 !important;
+  color: #f5dfaa !important;
+}
+
+.contact-body .site-footer p,
+.contact-body .site-footer span {
+  color: #f5dfaa !important;
+}
+
+.contact-body .footer-brand .brand-name {
+  color: #f5dfaa !important;
+}
+
+.contact-body .footer-brand .brand-name b {
+  color: #e8bd4f !important;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .contact-body .contact-page,
+  .contact-body .contact-section {
+    background: linear-gradient(
+      160deg,
+      #f4c5a8,
+      #e8aaa4,
+      #c0d4a2,
+      #e2c477
+    ) !important;
+  }
+
+  .contact-body .contact-card {
+    margin-bottom: 14px;
+  }
+}
+
