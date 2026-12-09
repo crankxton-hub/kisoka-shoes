@@ -83,3 +83,67 @@ img{display:block;max-width:100%}
   .contact-page .contact-section{padding-top:45px;padding-bottom:35px}
   .contact-main .page-title{font-size:39px}
 }
+@media screen and (max-width:768px){
+  body{
+    width:100%;
+    overflow-x:hidden;
+  }
+  .container{
+    width:92%;
+    margin:auto;
+  }
+  header {
+    padding:12px 0;
+  }
+  nav {
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+  }
+  nav a {
+    font-size:14px;
+  }
+  h1 {
+    font-size:30px;
+    line-hieght:1.2;
+  }
+  h2 {
+    font-size:24px;
+  }
+  p {
+    font-size:15px;
+    line-height:1.6;
+  }
+  img {
+    max-width:100%;
+    height:auto;
+  }
+  .products,
+  .product-grid,
+  .categories,
+  .services {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
+  }
+  button,
+  .btn {
+    max-width:100%;
+    padding:12px 18px:
+  }
+}
+@media screen and (max-width:480px){
+  h1 {
+    font-size:26px;
+  }
+  .products,
+  .product-grid,
+  .categories,
+  .services {
+    grid-template-columns:1fr;
+  }
+}
+
+  
+  
+   
