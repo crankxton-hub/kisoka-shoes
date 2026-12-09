@@ -144,70 +144,102 @@ img{display:block;max-width:100%}
   }
 }
 
-/* KISOKA SHOES - NATURAL PRODUCT IMAGE FIX */
+/* ===== KISOKA SHOES: SOFT LUXURY FIX ===== */
 
-/* Keep every shoe image natural */
-.hero-image-wrap img,
-.category-card img,
-.product-image img {
-    filter: none !important;
-    opacity: 1 !important;
-    mix-blend-mode: normal !important;
+:root {
+  --ink: #292536;
+  --ink-soft: #393347;
+  --paper: #eeeaf1;
+  --white: #ffffff;
+  --muted: #d0c9d8;
+  --line: #665b70;
+  --red: #d98bb4;
+  --green: #a78ac2;
 }
 
-/* Keep original shoe colours on hover */
-.hero-image-wrap:hover img,
-.category-card:hover img,
-.product-card:hover .product-image img {
-    filter: none !important;
-}
-
-/* Darken website backgrounds only */
+/* General text visibility */
 body {
-    background: #100d14;
-    color: #f8f5fa;
+  background: #302b39 !important;
+  color: #f7f3fa !important;
 }
 
-.products-section {
-    background: #19151f;
+p, small, li, label {
+  color: #e5deeb !important;
 }
 
-.home-tile {
-    background: #211a29;
+h1, h2, h3, h4, b, strong {
+  color: #ffffff !important;
 }
 
-.site-header {
-    background: rgba(16, 13, 20, .97);
+/* Navigation bar */
+header, .site-header, .navbar {
+  background: #393347 !important;
 }
 
-/* Product image background, not the image itself */
-.product-image {
-    background: #25202b;
+nav a, .nav-link {
+  color: #f5edf8 !important;
+  transition: 0.3s ease;
 }
 
-.hero-image-wrap {
-    background: #25202b;
+nav a:hover,
+nav a.active,
+.nav-link:hover,
+.nav-link.active {
+  color: #ffffff !important;
+  background: #87649f !important;
+  border-radius: 8px;
 }
 
-/* Keep buttons and highlights purple/pink */
-.button-primary,
-.nav-contact {
-    background: linear-gradient(135deg, #7626a8, #e83d9b);
+/* Buttons */
+.button, button {
+  background: #a77dbb !important;
+  color: #ffffff !important;
+  border: 1px solid #c9a4d9 !important;
 }
 
-.buy-button,
-.category-arrow {
-    color: #ff65ae;
+.button:hover, button:hover {
+  background: #d18bb5 !important;
+  color: #292536 !important;
 }
 
-/* Prevent extra colour overlay on category pictures */
-.category-card:after {
-    background: linear-gradient(
-        0deg,
-        rgba(8, 5, 12, .65),
-        transparent 65%
-    );
+/* Cards and sections */
+.category-card,
+.product-card,
+.contact-card,
+.benefit-card {
+  background: #40394a !important;
+  border-color: #655a70 !important;
+  color: #ffffff !important;
 }
+
+.category-card p,
+.product-card p,
+.contact-card small {
+  color: #e5deeb !important;
+}
+
+/* Inputs */
+input, textarea, select {
+  background: #eeeaf1 !important;
+  color: #292536 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #6d6475 !important;
+}
+
+
+/* Keep original shoe photo colors */
+.product-card img,
+.category-card img {
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+
+
+
 
   
   
