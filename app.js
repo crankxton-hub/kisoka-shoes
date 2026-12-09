@@ -68,8 +68,6 @@ const products = [
     image: "assets/sneaker-nyekundu.jpg",
     description: "Rangi nyekundu kwa hatua zenye ujasiri."
   }
-  {
-    id
 ];
 
 const categoryDetails = {
