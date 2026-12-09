@@ -237,6 +237,111 @@ textarea::placeholder {
   opacity: 1 !important;
 }
 
+/* =====================================
+   KISOKA SHOES - FINAL VISIBILITY FIX
+   ===================================== */
+
+/* 1. STAILI 01, 02, 03 - CATEGORY CARDS */
+.category-card {
+  background-color: #494052 !important;
+  color: #ffffff !important;
+  border: 1px solid #766482 !important;
+}
+
+.category-card h2,
+.category-card h3,
+.category-card h4,
+.category-card p,
+.category-card span,
+.category-card b,
+.category-card small {
+  color: #ffffff !important;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.45);
+}
+
+/* 2. NAVIGATION DROPDOWN */
+.dropdown-menu,
+.dropdown-content,
+.nav-links,
+nav ul {
+  background-color: #393044 !important;
+  border: 1px solid #756184 !important;
+}
+
+.dropdown-menu a,
+.dropdown-content a,
+.nav-links a,
+nav ul li a {
+  color: #f7f1fa !important;
+  background-color: transparent !important;
+}
+
+.dropdown-menu a:hover,
+.dropdown-content a:hover,
+.nav-links a:hover,
+nav ul li a:hover {
+  background-color: #76568e !important;
+  color: #ffffff !important;
+}
+
+/* Navigation button / menu toggle */
+.menu-toggle,
+.nav-toggle,
+.menu-btn,
+.hamburger {
+  background-color: #76568e !important;
+  color: #ffffff !important;
+  border: 1px solid #a78bb9 !important;
+  box-shadow: none !important;
+}
+
+.menu-toggle:hover,
+.nav-toggle:hover,
+.menu-btn:hover,
+.hamburger:hover {
+  background-color: #9b78b0 !important;
+  color: #ffffff !important;
+}
+
+/* 3. PRODUCT CARDS - VIATU */
+.product-card {
+  background-color: #403849 !important;
+  border: 1px solid #65566f !important;
+  color: #ffffff !important;
+}
+
+.product-card h2,
+.product-card h3,
+.product-card h4,
+.product-card p,
+.product-card span,
+.product-card small,
+.product-card b {
+  color: #f7f1fa !important;
+}
+
+.product-card .price,
+.product-card .product-price {
+  color: #e9a5ca !important;
+  font-weight: 700 !important;
+}
+
+/* Keep shoe photos natural */
+.product-card img,
+.category-card img {
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+/* Remove excessive white glow */
+button,
+.menu-toggle,
+.nav-toggle,
+.menu-btn,
+.hamburger {
+  box-shadow: none !important;
+}
+
 
 
 
