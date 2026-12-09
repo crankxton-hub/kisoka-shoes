@@ -83,269 +83,299 @@ img{display:block;max-width:100%}
   .contact-page .contact-section{padding-top:45px;padding-bottom:35px}
   .contact-main .page-title{font-size:39px}
 }
-@media screen and (max-width:768px){
-  body{
-    width:100%;
-    overflow-x:hidden;
-  }
-  .container{
-    width:92%;
-    margin:auto;
-  }
-  header {
-    padding:12px 0;
-  }
-  nav {
-    flex-wrap:wrap;
-    justify-content:center;
-    gap:12px;
-  }
-  nav a {
-    font-size:14px;
-  }
-  h1 {
-    font-size:30px;
-    line-hieght:1.2;
-  }
-  h2 {
-    font-size:24px;
-  }
-  p {
-    font-size:15px;
-    line-height:1.6;
-  }
-  img {
-    max-width:100%;
-    height:auto;
-  }
-  .products,
-  .product-grid,
-  .categories,
-  .services {
-    display:grid;
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:12px;
-  }
-  button,
-  .btn {
-    max-width:100%;
-    padding:12px 18px:
-  }
-}
-@media screen and (max-width:480px){
-  h1 {
-    font-size:26px;
-  }
-  .products,
-  .product-grid,
-  .categories,
-  .services {
-    grid-template-columns:1fr;
-  }
-}
 
-/* ===== KISOKA SHOES: SOFT LUXURY FIX ===== */
+/* =========================================
+   KISOKA SHOES - BALANCED LUXURY THEME
+   ========================================= */
 
 :root {
-  --ink: #292536;
-  --ink-soft: #393347;
-  --paper: #eeeaf1;
+  --ink: #30283a;
+  --ink-soft: #44394f;
+  --paper: #e9e4ec;
   --white: #ffffff;
-  --muted: #d0c9d8;
-  --line: #665b70;
-  --red: #d98bb4;
-  --green: #a78ac2;
+  --muted: #716979;
+  --line: #d5cbdc;
+  --red: #986bb0;
+  --green: #b18bbd;
 }
 
-/* General text visibility */
+/* GENERAL BACKGROUND AND TEXT */
 body {
-  background: #302b39 !important;
-  color: #f7f3fa !important;
+  background: #e9e4ec;
+  color: #30283a;
 }
 
-p, small, li, label {
-  color: #e5deeb !important;
+p {
+  color: #625a69;
 }
 
-h1, h2, h3, h4, b, strong {
-  color: #ffffff !important;
+small {
+  color: #716979;
 }
 
-/* Navigation bar */
-header, .site-header, .navbar {
-  background: #393347 !important;
+/* HEADER AND NAVIGATION */
+.site-header {
+  background: rgba(233, 228, 236, 0.97);
+  border-bottom: 1px solid #d2c8d9;
 }
 
-nav a, .nav-link {
-  color: #f5edf8 !important;
-  transition: 0.3s ease;
+.brand-mark {
+  border-color: #44394f;
 }
 
-nav a:hover,
-nav a.active,
+.brand-name small {
+  color: #766b7e;
+}
+
+.nav-link {
+  color: #62566c;
+}
+
 .nav-link:hover,
 .nav-link.active {
-  color: #ffffff !important;
-  background: #87649f !important;
-  border-radius: 8px;
+  color: #81539a;
 }
 
-/* Buttons */
-.button, button {
-  background: #a77dbb !important;
-  color: #ffffff !important;
-  border: 1px solid #c9a4d9 !important;
+.nav-link.active:after {
+  background: #986bb0;
 }
 
-.button:hover, button:hover {
-  background: #d18bb5 !important;
-  color: #292536 !important;
+.nav-contact {
+  background: #76558c;
+  color: #ffffff;
 }
 
-/* Cards and sections */
-.category-card,
-.product-card,
-.contact-card,
-.benefit-card {
-  background: #40394a !important;
-  border-color: #655a70 !important;
-  color: #ffffff !important;
+.nav-contact:hover,
+.nav-contact[aria-current="page"] {
+  background: #563d69;
+  color: #ffffff;
 }
 
-.category-card p,
-.product-card p,
-.contact-card small {
-  color: #e5deeb !important;
+/* MOBILE MENU */
+.menu-toggle {
+  background: #ded4e5;
+  border: 1px solid #bca9c9;
+  border-radius: 7px;
 }
 
-/* Inputs */
-input, textarea, select {
-  background: #eeeaf1 !important;
-  color: #292536 !important;
+.menu-toggle span {
+  background: #493755;
 }
 
-input::placeholder,
-textarea::placeholder {
-  color: #6d6475 !important;
+@media (max-width: 620px) {
+  .main-nav {
+    background: #e7e0eb;
+    border-bottom: 1px solid #c9bbd2;
+    box-shadow: 0 8px 18px rgba(48, 40, 58, 0.12);
+  }
+
+  .main-nav.is-open {
+    background: #e7e0eb;
+  }
+
+  .main-nav .nav-link {
+    color: #44394f;
+    border-bottom: 1px solid #d2c7db;
+  }
+
+  .main-nav .nav-link.active {
+    color: #8759a0;
+    font-weight: 800;
+  }
+
+  .main-nav .nav-contact {
+    background: #76558c;
+    color: white;
+  }
 }
 
-
-/* Keep original shoe photo colors */
-.product-card img,
-.category-card img {
-  filter: none !important;
-  opacity: 1 !important;
-}
-
-/* =====================================
-   KISOKA SHOES - FINAL VISIBILITY FIX
-   ===================================== */
-
-/* 1. STAILI 01, 02, 03 - CATEGORY CARDS */
+/* STYLI 01, 02, 03 */
 .category-card {
-  background-color: #494052 !important;
-  color: #ffffff !important;
-  border: 1px solid #766482 !important;
+  background: #393044;
+  border: 1px solid #766482;
 }
 
-.category-card h2,
-.category-card h3,
-.category-card h4,
-.category-card p,
-.category-card span,
-.category-card b,
-.category-card small {
-  color: #ffffff !important;
-  text-shadow: 0 1px 3px rgba(0,0,0,0.45);
-}
-
-/* 2. NAVIGATION DROPDOWN */
-.dropdown-menu,
-.dropdown-content,
-.nav-links,
-nav ul {
-  background-color: #393044 !important;
-  border: 1px solid #756184 !important;
-}
-
-.dropdown-menu a,
-.dropdown-content a,
-.nav-links a,
-nav ul li a {
-  color: #f7f1fa !important;
-  background-color: transparent !important;
-}
-
-.dropdown-menu a:hover,
-.dropdown-content a:hover,
-.nav-links a:hover,
-nav ul li a:hover {
-  background-color: #76568e !important;
-  color: #ffffff !important;
-}
-
-/* Navigation button / menu toggle */
-.menu-toggle,
-.nav-toggle,
-.menu-btn,
-.hamburger {
-  background-color: #76568e !important;
-  color: #ffffff !important;
-  border: 1px solid #a78bb9 !important;
-  box-shadow: none !important;
-}
-
-.menu-toggle:hover,
-.nav-toggle:hover,
-.menu-btn:hover,
-.hamburger:hover {
-  background-color: #9b78b0 !important;
-  color: #ffffff !important;
-}
-
-/* 3. PRODUCT CARDS - VIATU */
-.product-card {
-  background-color: #403849 !important;
-  border: 1px solid #65566f !important;
-  color: #ffffff !important;
-}
-
-.product-card h2,
-.product-card h3,
-.product-card h4,
-.product-card p,
-.product-card span,
-.product-card small,
-.product-card b {
-  color: #f7f1fa !important;
-}
-
-.product-card .price,
-.product-card .product-price {
-  color: #e9a5ca !important;
-  font-weight: 700 !important;
-}
-
-/* Keep shoe photos natural */
-.product-card img,
 .category-card img {
+  opacity: 1;
+  filter: none;
+}
+
+.category-card:hover img {
+  opacity: 1;
+}
+
+.category-card:after {
+  background: linear-gradient(
+    0deg,
+    rgba(35, 27, 43, 0.88) 0%,
+    rgba(35, 27, 43, 0.48) 48%,
+    rgba(35, 27, 43, 0.08) 100%
+  );
+}
+
+.category-number {
+  background: rgba(48, 40, 58, 0.82);
+  color: #ffffff;
+  padding: 7px 10px;
+}
+
+.category-kicker,
+.category-count {
+  color: #f0e8f3;
+}
+
+.category-content b {
+  color: #ffffff;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+.category-arrow {
+  background: rgba(48, 40, 58, 0.75);
+  border-color: #d8c8e1;
+  color: #ffffff;
+}
+
+.category-card:hover .category-arrow {
+  background: #986bb0;
+  border-color: #986bb0;
+}
+
+/* PRODUCTS SECTION */
+.products-section {
+  background: #e1dbe6;
+}
+
+.product-toolbar {
+  border-color: #cfc4d7;
+}
+
+.filter-button {
+  color: #62566c;
+}
+
+.filter-button:hover {
+  color: #44394f;
+  border-color: #a990b9;
+}
+
+.filter-button.is-active {
+  background: #76558c;
+  color: #ffffff;
+}
+
+.sample-note {
+  color: #655b6d;
+}
+
+/* SHOE PRODUCT CARDS */
+.product-card {
+  background: transparent;
+  border: none;
+}
+
+.product-image {
+  background: #d8d1df;
+}
+
+.product-image img {
+  filter: none;
+  opacity: 1;
+}
+
+.product-category {
+  background: rgba(245, 240, 248, 0.96);
+  color: #493b55;
+}
+
+.product-title {
+  color: #30283a;
+}
+
+.product-description {
+  color: #655c6c;
+}
+
+.product-price {
+  color: #76518d;
+}
+
+.sample-price {
+  color: #756b7d;
+}
+
+.product-price-row {
+  border-color: #cfc4d7;
+}
+
+.buy-button {
+  color: #86539e;
+}
+
+.buy-button:hover {
+  color: #593b70;
+}
+
+/* OTHER SMALL TEXT */
+.section-aside,
+.page-lede,
+.about-detail p,
+.about-story-copy p,
+.about-values p {
+  color: #665e6c;
+}
+
+.home-tile {
+  background: #ded7e4;
+}
+
+.home-tile:hover {
+  background: #d4c9dd;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+  background: #393044;
+}
+
+.contact-card {
+  border-color: #71627d;
+}
+
+.contact-card b {
+  color: #ffffff;
+}
+
+.contact-card small {
+  color: #d0c5d8;
+}
+
+.contact-label {
+  color: #d0c5d8;
+}
+
+/* BUTTONS */
+.button-primary {
+  background: #986bb0;
+  color: #ffffff;
+}
+
+.button-primary:hover {
+  background: #79518f;
+}
+
+.button-light {
+  background: #eee8f2;
+  color: #393044;
+}
+
+/* FOOTER */
+.site-footer {
+  background: #282330;
+}
+
+/* KEEP ORIGINAL PRODUCT PHOTO COLORS */
+.product-card img,
+.category-card img,
+.hero-image-wrap img {
   filter: none !important;
-  opacity: 1 !important;
 }
-
-/* Remove excessive white glow */
-button,
-.menu-toggle,
-.nav-toggle,
-.menu-btn,
-.hamburger {
-  box-shadow: none !important;
-}
-
-
-
-
-
-  
-  
-   
