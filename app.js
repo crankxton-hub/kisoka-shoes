@@ -18,7 +18,8 @@ const products = [
     id: "loafer-weusi",
     name: "Loafer Nyeusi ya Kawaida",
     category: "Men's Official",
-    price: 85000,
+    price: 50000,
+    size:40--45,
     image: "assets/loafer-weusi.jpg",
     description: "Chaguo la nadhifu kwa siku za kazi."
   },
@@ -26,7 +27,8 @@ const products = [
     id: "loafer-mapambo",
     name: "Loafer Nyeusi Yenye Mapambo",
     category: "Men's Official",
-    price: 90000,
+    price: 50000,
+    size:40--45,
     image: "assets/loafer-mapambo.jpg",
     description: "Muonekano wa ofisini wenye mguso wa kipekee."
   },
@@ -34,7 +36,8 @@ const products = [
     id: "retro-nyeupe",
     name: "Sneaker Nyeupe na Nyekundu",
     category: "Jordan",
-    price: 95000,
+    price: 55000,
+    size:40--45,
     image: "assets/sneaker-nyeupe.jpg",
     description: "Rangi nyepesi inayokamilisha mtindo wa mtaani."
   },
@@ -42,7 +45,8 @@ const products = [
     id: "retro-kijani",
     name: "Sneaker ya Kijani",
     category: "Jordan",
-    price: 95000,
+    price: 55000,
+    size:40--45,
     image: "assets/sneaker-kijani.jpg",
     description: "Rangi ya kijani kwa mwonekano unaojitofautisha."
   },
@@ -50,7 +54,8 @@ const products = [
     id: "retro-nyeusi",
     name: "Sneaker Nyeusi",
     category: "Nike",
-    price: 95000,
+    price: 55000,
+    size:40--45,
     image: "assets/sneaker-nyeusi.jpg",
     description: "Rangi nyeusi rahisi kuoanisha na mavazi mengi."
   },
@@ -58,7 +63,8 @@ const products = [
     id: "retro-nyekundu",
     name: "Sneaker Nyekundu",
     category: "Nike",
-    price: 95000,
+    price: 55000,
+    size:40--45,
     image: "assets/sneaker-nyekundu.jpg",
     description: "Rangi nyekundu kwa hatua zenye ujasiri."
   }
