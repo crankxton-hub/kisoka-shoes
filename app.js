@@ -8,7 +8,7 @@
 
 const SHOP_CONTACT = {
   phone: "+255 755 315 397", // Mfano tu — weka namba halisi ya duka
-  whatsapp: "255755315397", // Mfano tu — tarakimu za namba bila + au nafasi
+  whatsapp: "255676845373", // Mfano tu — tarakimu za namba bila + au nafasi
   email: "kisokashoes@example.com", // Mfano tu — badilisha kabla ya kuchapisha
   location: "Arusha, Tanzania" // Mfano tu — weka eneo halisi
 };
