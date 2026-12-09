@@ -144,6 +144,71 @@ img{display:block;max-width:100%}
   }
 }
 
+/* KISOKA SHOES - NATURAL PRODUCT IMAGE FIX */
+
+/* Keep every shoe image natural */
+.hero-image-wrap img,
+.category-card img,
+.product-image img {
+    filter: none !important;
+    opacity: 1 !important;
+    mix-blend-mode: normal !important;
+}
+
+/* Keep original shoe colours on hover */
+.hero-image-wrap:hover img,
+.category-card:hover img,
+.product-card:hover .product-image img {
+    filter: none !important;
+}
+
+/* Darken website backgrounds only */
+body {
+    background: #100d14;
+    color: #f8f5fa;
+}
+
+.products-section {
+    background: #19151f;
+}
+
+.home-tile {
+    background: #211a29;
+}
+
+.site-header {
+    background: rgba(16, 13, 20, .97);
+}
+
+/* Product image background, not the image itself */
+.product-image {
+    background: #25202b;
+}
+
+.hero-image-wrap {
+    background: #25202b;
+}
+
+/* Keep buttons and highlights purple/pink */
+.button-primary,
+.nav-contact {
+    background: linear-gradient(135deg, #7626a8, #e83d9b);
+}
+
+.buy-button,
+.category-arrow {
+    color: #ff65ae;
+}
+
+/* Prevent extra colour overlay on category pictures */
+.category-card:after {
+    background: linear-gradient(
+        0deg,
+        rgba(8, 5, 12, .65),
+        transparent 65%
+    );
+}
+
   
   
    
