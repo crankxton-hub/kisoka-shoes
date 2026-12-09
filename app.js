@@ -7,10 +7,10 @@
 */
 
 const SHOP_CONTACT = {
-  phone: "+255 700 000 000", // Mfano tu — weka namba halisi ya duka
-  whatsapp: "255700000000", // Mfano tu — tarakimu za namba bila + au nafasi
+  phone: "+255 755 315 397", // Mfano tu — weka namba halisi ya duka
+  whatsapp: "255755315397", // Mfano tu — tarakimu za namba bila + au nafasi
   email: "kisokashoes@example.com", // Mfano tu — badilisha kabla ya kuchapisha
-  location: "Dar es Salaam, Tanzania" // Mfano tu — weka eneo halisi
+  location: "Arusha, Tanzania" // Mfano tu — weka eneo halisi
 };
 
 const products = [
