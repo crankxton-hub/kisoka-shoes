@@ -104,13 +104,6 @@ body {
   color: #292631 !important;
 }
 
-/* HEADINGS AND TEXT */
-h1, h2, h3, h4,
-p, span, label, small,
-strong, b, li {
-  color: #292631;
-}
-
 /* HEADER */
 .site-header {
   background: #e9e3ed !important;
