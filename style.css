@@ -265,3 +265,50 @@ strong, b, li {
   }
 }
 
+/* KISOKA SHOES - VISIBLE GOLD ACCENTS */
+
+:root {
+  --gold: #C9A34A;
+  --gold-light: #E5C878;
+}
+
+/* Product prices */
+.product-price {
+  color: #A47A25 !important;
+  font-weight: 800 !important;
+}
+
+/* Product labels */
+.product-category {
+  color: #A47A25 !important;
+}
+
+/* Gold details on product cards */
+.product-card {
+  border-top: 3px solid #C9A34A !important;
+}
+
+/* Gold hover effect */
+.product-card:hover {
+  border-color: #C9A34A !important;
+  box-shadow: 0 8px 24px rgba(201, 163, 74, 0.18);
+}
+
+/* Gold button accents */
+.buy-button:hover,
+.nav-contact:hover {
+  background: #C9A34A !important;
+  color: #292631 !important;
+}
+
+/* Gold borders and small highlights */
+.category-card {
+  border: 1px solid #D8BD79 !important;
+}
+
+/* Keep shoe photos original */
+.product-card img,
+.category-card img {
+  filter: none !important;
+}
+
